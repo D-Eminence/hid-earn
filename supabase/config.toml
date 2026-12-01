@@ -1,0 +1,13 @@
+project_id = "health-id-partner-hub"
+[auth]
+site_url = "https://health-id-partner-hub.vercel.app"
+additional_redirect_urls = ["http://localhost:5173/auth/callback", "https://health-id-partner-hub.vercel.app/auth/callback"]
+enable_signup = false
+[functions.invite-aggregator]
+verify_jwt = false
+[functions.send-otp]
+verify_jwt = false
+[functions.notify-agreement]
+verify_jwt = false
+[functions.send-password-reset]
+verify_jwt = false
